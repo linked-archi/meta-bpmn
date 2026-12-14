@@ -1,0 +1,109 @@
+{
+  "id": "meta-bpmn",
+  "requires": [
+    "meta-core"
+  ],
+  "assets": [
+    {
+      "file": "bpmn-lite/bpmn-lite-metamodel.ttl",
+      "namespace": "https://meta.linked.archi/bpmn-lite/metamodel#"
+    },
+    {
+      "file": "bpmn-lite/bpmn-lite-notation.ttl",
+      "namespace": "https://meta.linked.archi/bpmn-lite/notation#"
+    },
+    {
+      "file": "bpmn-lite/bpmn-lite-tax.ttl",
+      "namespace": "https://meta.linked.archi/bpmn-lite/tax#"
+    },
+    {
+      "file": "bpmn-lite/linkedarchi-bpmn-lite-onto.ttl",
+      "namespace": "https://meta.linked.archi/bpmn-lite/onto#"
+    },
+    {
+      "file": "bpmn-lite/linkedarchi-bpmn-lite-shacl.ttl",
+      "namespace": "https://meta.linked.archi/bpmn-lite/shapes#"
+    },
+    {
+      "file": "bpmn/bpmn-deliverable-templates.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/deliverable-templates#"
+    },
+    {
+      "file": "bpmn/bpmn-metamodel.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/metamodel#"
+    },
+    {
+      "file": "bpmn/bpmn-notation.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/notation#"
+    },
+    {
+      "file": "bpmn/bpmn-tax.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/tax#"
+    },
+    {
+      "file": "bpmn/bpmn-viewpoints.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/viewpoints#"
+    },
+    {
+      "file": "bpmn/linkedarchi-bpmn-infra-onto.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/infra#"
+    },
+    {
+      "file": "bpmn/linkedarchi-bpmn-infra-shacl.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/infra-shapes#"
+    },
+    {
+      "file": "bpmn/linkedarchi-bpmn-onto.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/onto#"
+    },
+    {
+      "file": "bpmn/linkedarchi-bpmn-shacl.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/onto-shapes#"
+    },
+    {
+      "file": "bpmn/linkedarchi-bpmn-suite-imports.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/suite#"
+    },
+    {
+      "file": "bpmn/linkedarchi-bpmn-suite-shapes.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/suite-shapes#"
+    },
+    {
+      "file": "bpmn/linkedarchi-bpmndi-onto.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/di#"
+    },
+    {
+      "file": "bpmn/linkedarchi-bpmndi-shacl.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/di-shapes#"
+    },
+    {
+      "file": "bpmn/linkedarchi-dc-onto.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/dc#"
+    },
+    {
+      "file": "bpmn/linkedarchi-dc-shacl.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/dc-shapes#"
+    },
+    {
+      "file": "bpmn/linkedarchi-di-onto.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/di-core#"
+    },
+    {
+      "file": "bpmn/linkedarchi-di-shacl.ttl",
+      "namespace": "https://meta.linked.archi/bpmn/di-core-shapes#"
+    }
+  ],
+  "staticAssets": [
+    {
+      "directory": "bpmn/icons/glyphs",
+      "mount": "/bpmn/icons/glyphs/"
+    },
+    {
+      "directory": "bpmn-lite/icons/glyphs",
+      "mount": "/bpmn-lite/icons/glyphs/"
+    }
+  ],
+  "files": [
+    "bpmn/templates/process-documentation.md.hbs"
+  ]
+}

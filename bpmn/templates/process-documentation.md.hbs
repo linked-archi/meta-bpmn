@@ -1,0 +1,75 @@
+---
+title: "Process Documentation"
+date: "{{meta.date}}"
+author: "{{meta.author}}"
+status: "{{meta.status}}"
+version: "{{meta.version}}"
+---
+
+# Process Documentation
+
+{{#if meta.description}}
+> {{meta.description}}
+{{/if}}
+
+| Property | Value |
+|----------|-------|
+| Date | {{meta.date}} |
+| Author | {{meta.author}} |
+| Status | {{meta.status}} |
+| Version | {{meta.version}} |
+| Metamodel | BPMN 2.0.2 |
+
+---
+
+## 1. Process Flows
+
+Sequence of activities within each business process.
+
+{{#if views.processFlows.diagram}}
+![Process Flow Diagram]({{views.processFlows.diagram}})
+{{/if}}
+
+### Flow Elements
+
+| Element | Type | Process | Description |
+|---------|------|---------|-------------|
+{{#each processFlows}}
+| {{this.label}} | {{this.type}} | {{this.process}} | {{this.description}} |
+{{/each}}
+
+---
+
+## 2. Participant Collaborations
+
+Interactions between participants via message flows.
+
+{{#if views.collaborations.diagram}}
+![Collaboration Diagram]({{views.collaborations.diagram}})
+{{/if}}
+
+### Collaborations & Participants
+
+| Collaboration | Participant | Message Flow |
+|---------------|-------------|-------------|
+{{#each collaborations}}
+| {{this.collabLabel}} | {{this.participantLabel}} | {{this.messageFlowLabel}} |
+{{/each}}
+
+---
+
+## 3. Conversation Overview
+
+High-level communication topics between participants.
+
+{{#if views.conversations.diagram}}
+![Conversation Diagram]({{views.conversations.diagram}})
+{{/if}}
+
+### Conversations
+
+| Conversation | Participant |
+|-------------|-------------|
+{{#each conversations}}
+| {{this.conversationLabel}} | {{this.participantLabel}} |
+{{/each}}
